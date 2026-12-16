@@ -175,6 +175,14 @@ A representative response for the query `machine learning`. Some related arrays 
 
 ---
 
+<!-- one-click-install:start -->
+## One-click install
+
+Add the Baidu Search API to your editor as an MCP server in one click. Each button carries only the server URL; your client opens Apify's sign-in on first use, so no token goes in the link.
+
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=baidu-search-scraper&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWFjdG9ycyxkb2NzLGpvaG52Yy9CYWlkdS1TZWFyY2gtU2NyYXBlciJ9) [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=baidu-search-scraper&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dactors%2Cdocs%2Cjohnvc%2FBaidu-Search-Scraper%22%7D) [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=baidu-search-scraper&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dactors%2Cdocs%2Cjohnvc%2FBaidu-Search-Scraper%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) [![Add to Replit](https://replit.com/badge?caption=Add%20to%20Replit)](https://replit.com/integrations?mcp=eyJkaXNwbGF5TmFtZSI6IkJhaWR1IFNlYXJjaCBBUEkiLCJiYXNlVXJsIjoiaHR0cHM6Ly9tY3AuYXBpZnkuY29tLz90b29scz1hY3RvcnMsZG9jcyxqb2hudmMvQmFpZHUtU2VhcmNoLVNjcmFwZXIifQ%3D%3D)
+<!-- one-click-install:end -->
+
 ## Use as an MCP tool
 
 You can load the Baidu API as an MCP tool so assistants call it for you. The MCP server URL preloads just this one Actor:
